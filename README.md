@@ -28,4 +28,4 @@ This repository is a **public-facing, documentation-only showcase**. It does **n
 
 **Current state:** Public presentation draft; content and any future media are subject to owner review before publication.
 
-See [Project overview](PROJECT_OVERVIEW.md), [Grok application draft](GROK_APPLICATION_DRAFT.md), and [Security](SECURITY.md).
+See [Project overview](PROJECT_OVERVIEW.md), [Security](SECURITY.md), and [Rights & licensing notice](RIGHTS_NOTICE.md).
